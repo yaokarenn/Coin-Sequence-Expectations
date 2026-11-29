@@ -50,5 +50,12 @@ Reset Button,
 5. Click reset to restart
 
 **Roadmap:**
-- [x] Flip counter that resets each round
+## Roadmap
+
+- [x] Flip a "coin" and detect the selected sequence
+- [x] Reset the current round
+- [x] Add a flip counter that resets each round (Schedule feature)
 - [x] Select HH, TT, HT, or TH as the target pattern
+- [x] Show completed round counts and their average
+- [ ] Animate the coin flipping and landing on heads or tails
+- [ ] Display the theoretical expected count alongside the observed average
